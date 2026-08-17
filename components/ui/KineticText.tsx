@@ -2,7 +2,7 @@
 
 import { useRef } from "react";
 import { useGSAP } from "@gsap/react";
-import { gsap, registerGsap, prefersReducedMotion } from "@/lib/gsap";
+import { gsap, registerGsap, prefersReducedMotion, NOVA_EASE } from "@/lib/gsap";
 
 type KineticTextProps = {
   text: string;
@@ -31,7 +31,7 @@ export function KineticText({ text, as = "p", className }: KineticTextProps) {
         opacity: 1,
         y: 0,
         duration: 0.7,
-        ease: "cubic-bezier(.2,.8,.2,1)",
+        ease: NOVA_EASE,
         stagger: 0.04,
         scrollTrigger: {
           trigger: containerRef.current,
