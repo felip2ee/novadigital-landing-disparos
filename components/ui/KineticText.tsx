@@ -8,9 +8,10 @@ type KineticTextProps = {
   text: string;
   as?: "h1" | "h2" | "p";
   className?: string;
+  highlightWords?: string[];
 };
 
-export function KineticText({ text, as = "p", className }: KineticTextProps) {
+export function KineticText({ text, as = "p", className, highlightWords = [] }: KineticTextProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const Tag = as;
   const words = text.split(" ");
@@ -46,16 +47,19 @@ export function KineticText({ text, as = "p", className }: KineticTextProps) {
   return (
     <div ref={containerRef}>
       <Tag className={className}>
-        {words.map((word, i) => (
-          <span
-            key={i}
-            data-word
-            className="inline-block will-change-transform"
-          >
-            {word}
-            {i < words.length - 1 ? " " : ""}
-          </span>
-        ))}
+        {words.map((word, i) => {
+          const isHighlighted = highlightWords.includes(word.replace(/[.,!?]/g, ""));
+          return (
+            <span
+              key={i}
+              data-word
+              className={`inline-block will-change-transform ${isHighlighted ? "text-nova-blue" : ""}`}
+            >
+              {word}
+              {i < words.length - 1 ? " " : ""}
+            </span>
+          );
+        })}
       </Tag>
     </div>
   );
