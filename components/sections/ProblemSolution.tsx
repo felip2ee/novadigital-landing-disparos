@@ -23,26 +23,30 @@ export function ProblemSolution() {
         em grande escala. Ela é chamada de API Oficial do WhatsApp.
       </p>
 
-      <div className="mt-12 grid grid-cols-1 gap-6 md:grid-cols-3">
-        <div className="flex items-center gap-3 rounded-lg border border-nova-gray-200 bg-nova-white p-5">
+      <p className="mt-8 text-sm font-semibold uppercase tracking-[0.06em] text-nova-gray-500">
+        Na prática, funciona assim:
+      </p>
+      <p className="mt-3 max-w-2xl text-lg font-semibold leading-relaxed text-nova-black">
+        Sua empresa usa um único número e uma plataforma para enviar campanhas para milhares de clientes.
+      </p>
+
+      <div className="mt-8 flex items-center gap-4">
+        <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-nova-gray-200 bg-nova-white">
           <Smartphone size={20} strokeWidth={1.5} className="text-nova-gray-500" />
+        </div>
+        <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-nova-gray-200 bg-nova-white">
           <Ban size={20} strokeWidth={1.5} className="text-nova-gray-500" />
-          <p className="text-sm text-nova-gray-600">Sem múltiplos aparelhos</p>
         </div>
-        <div className="flex items-center gap-3 rounded-lg border border-nova-gray-200 bg-nova-white p-5">
+        <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-nova-gray-200 bg-nova-white">
           <MessageSquareText size={20} strokeWidth={1.5} className="text-nova-blue" />
-          <p className="text-sm text-nova-gray-600">
-            Um único número, uma plataforma
-          </p>
-        </div>
-        <div className="flex items-center gap-3 rounded-lg border border-nova-gray-200 bg-nova-white p-5">
-          <p className="text-sm text-nova-gray-600">
-            Escala conforme o limite liberado da conta
-          </p>
         </div>
       </div>
 
-      <div className="mt-16 grid grid-cols-1 gap-8 md:grid-cols-3">
+      <p className="mt-12 text-base leading-relaxed text-nova-gray-600">
+        Dependendo do limite liberado para sua conta, é possível escalar para:
+      </p>
+
+      <div className="mt-6 grid grid-cols-1 gap-8 md:grid-cols-3">
         {scaleTiers.map((tier) => (
           <div key={tier.value}>
             <Counter
