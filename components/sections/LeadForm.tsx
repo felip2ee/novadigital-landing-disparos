@@ -41,12 +41,16 @@ export function LeadForm() {
               </label>
               <input
                 id="nome"
+                name="nome"
+                autoComplete="name"
                 value={nome}
                 onChange={(e) => setNome(e.target.value)}
-                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                aria-invalid={Boolean(errors.nome)}
+                aria-describedby={errors.nome ? "nome-error" : undefined}
+                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-nova-blue/10"
               />
               {errors.nome && (
-                <p className="mt-1 text-sm text-red-600" role="alert">{errors.nome}</p>
+                <p id="nome-error" className="mt-1 text-sm text-nova-danger" role="alert">{errors.nome}</p>
               )}
             </div>
 
@@ -56,12 +60,18 @@ export function LeadForm() {
               </label>
               <input
                 id="whatsapp"
+                name="whatsapp"
+                type="tel"
+                inputMode="tel"
+                autoComplete="tel"
                 value={whatsapp}
                 onChange={(e) => setWhatsapp(e.target.value)}
-                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                aria-invalid={Boolean(errors.whatsapp)}
+                aria-describedby={errors.whatsapp ? "whatsapp-error" : undefined}
+                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-nova-blue/10"
               />
               {errors.whatsapp && (
-                <p className="mt-1 text-sm text-red-600" role="alert">{errors.whatsapp}</p>
+                <p id="whatsapp-error" className="mt-1 text-sm text-nova-danger" role="alert">{errors.whatsapp}</p>
               )}
             </div>
 
@@ -71,12 +81,15 @@ export function LeadForm() {
               </label>
               <input
                 id="faturamento"
+                name="faturamento"
                 value={faturamento}
                 onChange={(e) => setFaturamento(e.target.value)}
-                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                aria-invalid={Boolean(errors.faturamento)}
+                aria-describedby={errors.faturamento ? "faturamento-error" : undefined}
+                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-nova-blue/10"
               />
               {errors.faturamento && (
-                <p className="mt-1 text-sm text-red-600" role="alert">{errors.faturamento}</p>
+                <p id="faturamento-error" className="mt-1 text-sm text-nova-danger" role="alert">{errors.faturamento}</p>
               )}
             </div>
 

@@ -10,6 +10,7 @@ const config: Config = {
           black: "#111111",
           white: "#FFFFFF",
           bg: "#F7F7F5",
+          danger: "#DC2626",
           gray: {
             25: "#FCFCFB",
             50: "#F8F8F7",

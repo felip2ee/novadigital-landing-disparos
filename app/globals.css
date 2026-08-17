@@ -6,9 +6,10 @@ html {
   scroll-behavior: smooth;
 }
 
-body {
-  background: #f7f7f5;
-  color: #111111;
+@layer base {
+  body {
+    @apply bg-nova-bg text-nova-black;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -36,14 +36,16 @@ export function CaseStudy() {
       ref={sectionRef}
       className="flex min-h-screen flex-col justify-center bg-nova-black px-8 py-24 text-nova-white md:px-16"
     >
-      <p className="text-sm font-semibold uppercase tracking-[0.06em] text-nova-gray-400">
-        Case Fast Escova
-      </p>
+      <h2 className="text-sm font-semibold uppercase tracking-[0.06em] text-nova-gray-400">
+        Foi o que aconteceu com a Fast Escova
+      </h2>
       <p className="mt-4 max-w-2xl text-base leading-relaxed text-nova-gray-300">
         A Fast Escova tinha uma base de aproximadamente 30 mil contatos.
         Antes, chegou a usar 6 telefones diferentes para tentar falar com
         seus clientes e sofria com bloqueios frequentes. Depois, passou a
-        usar a estrutura oficial do WhatsApp com um único número.
+        usar a estrutura oficial do WhatsApp com um único número. E começou
+        a enviar campanhas para clientes que já haviam comprado. Segundo o
+        case, o resultado foi:
       </p>
       <p
         ref={statRef}

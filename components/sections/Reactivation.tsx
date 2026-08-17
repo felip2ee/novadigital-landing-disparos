@@ -14,7 +14,7 @@ export function Reactivation() {
       </p>
       <a
         href="#lead-form"
-        className="mt-8 inline-block rounded-md bg-nova-blue px-6 py-3 text-sm font-semibold text-nova-white transition-colors duration-200 ease-nova hover:bg-blue-700"
+        className="mt-8 inline-block rounded-md bg-nova-blue px-6 py-3 text-sm font-semibold text-nova-white transition-colors duration-200 ease-nova hover:bg-nova-black"
       >
         QUERO ATIVAR MINHA BASE PELO WHATSAPP
       </a>
