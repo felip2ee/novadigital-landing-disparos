@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import { useGSAP } from "@gsap/react";
 import { gsap, registerGsap, prefersReducedMotion, NOVA_EASE } from "@/lib/gsap";
 
@@ -28,7 +28,7 @@ export function Counter({ to, format = defaultFormat, className }: CounterProps)
     const obj = { value: 0 };
     gsap.to(obj, {
       value: to,
-      duration: 1.4,
+      duration: 0.8,
       ease: NOVA_EASE,
       onUpdate: () => setDisplay(obj.value),
       scrollTrigger: {
