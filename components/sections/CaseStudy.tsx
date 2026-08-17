@@ -38,7 +38,7 @@ export function CaseStudy() {
     >
       <div className="aspect-[4/5] w-full overflow-hidden rounded-2xl border border-nova-gray-800 bg-nova-gray-900">
         <img
-          src="/images/case-fast-escova.jpg"
+          src="/images/case-fast-escova.webp"
           alt="Equipe da Fast Escova atendendo clientes no salão"
           className="h-full w-full object-cover"
         />
