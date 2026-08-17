@@ -1,9 +1,13 @@
+import { KineticText } from "@/components/ui/KineticText";
+
 export default function Home() {
   return (
-    <main>
-      <h1 className="p-8 text-2xl font-semibold text-nova-black">
-        NovaDigital — Disparos WhatsApp
-      </h1>
+    <main className="p-8">
+      <KineticText
+        as="h1"
+        className="text-4xl font-semibold text-nova-black"
+        text="Envie milhares de mensagens pelo WhatsApp usando um único número"
+      />
     </main>
   );
 }
