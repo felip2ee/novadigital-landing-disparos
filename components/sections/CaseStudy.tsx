@@ -1,0 +1,57 @@
+"use client";
+
+import { useRef } from "react";
+import { useGSAP } from "@gsap/react";
+import { gsap, registerGsap, prefersReducedMotion, NOVA_EASE } from "@/lib/gsap";
+
+export function CaseStudy() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const statRef = useRef<HTMLParagraphElement>(null);
+
+  useGSAP(
+    () => {
+      registerGsap();
+      if (prefersReducedMotion() || !sectionRef.current || !statRef.current) return;
+
+      gsap.set(statRef.current, { opacity: 0, y: 32 });
+      gsap.to(statRef.current, {
+        opacity: 1,
+        y: 0,
+        duration: 0.8,
+        ease: NOVA_EASE,
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: "top top",
+          end: "+=60%",
+          pin: true,
+          scrub: 0.5,
+        },
+      });
+    },
+    { scope: sectionRef }
+  );
+
+  return (
+    <section
+      ref={sectionRef}
+      className="flex min-h-screen flex-col justify-center bg-nova-black px-8 py-24 text-nova-white md:px-16"
+    >
+      <p className="text-sm font-semibold uppercase tracking-[0.06em] text-nova-gray-400">
+        Case Fast Escova
+      </p>
+      <p className="mt-4 max-w-2xl text-base leading-relaxed text-nova-gray-300">
+        A Fast Escova tinha uma base de aproximadamente 30 mil contatos.
+        Antes, chegou a usar 6 telefones diferentes para tentar falar com
+        seus clientes e sofria com bloqueios frequentes. Depois, passou a
+        usar a estrutura oficial do WhatsApp com um único número.
+      </p>
+      <p
+        ref={statRef}
+        className="mt-10 max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.03em] md:text-6xl"
+      >
+        O faturamento dobrou com campanhas de remarketing para a própria
+        base.
+      </p>
+    </section>
+  );
+}
