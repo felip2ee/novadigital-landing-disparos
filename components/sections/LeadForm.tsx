@@ -43,10 +43,10 @@ export function LeadForm() {
                 id="nome"
                 value={nome}
                 onChange={(e) => setNome(e.target.value)}
-                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
               />
               {errors.nome && (
-                <p className="mt-1 text-sm text-red-600">{errors.nome}</p>
+                <p className="mt-1 text-sm text-red-600" role="alert">{errors.nome}</p>
               )}
             </div>
 
@@ -58,10 +58,10 @@ export function LeadForm() {
                 id="whatsapp"
                 value={whatsapp}
                 onChange={(e) => setWhatsapp(e.target.value)}
-                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
               />
               {errors.whatsapp && (
-                <p className="mt-1 text-sm text-red-600">{errors.whatsapp}</p>
+                <p className="mt-1 text-sm text-red-600" role="alert">{errors.whatsapp}</p>
               )}
             </div>
 
@@ -73,10 +73,10 @@ export function LeadForm() {
                 id="faturamento"
                 value={faturamento}
                 onChange={(e) => setFaturamento(e.target.value)}
-                className="mt-1 h-11 w-full rounded-md border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
+                className="mt-1 h-11 w-full rounded-lg border border-nova-gray-300 px-3 text-sm focus:border-nova-blue focus:outline-none focus:ring-[3px] focus:ring-blue-100"
               />
               {errors.faturamento && (
-                <p className="mt-1 text-sm text-red-600">{errors.faturamento}</p>
+                <p className="mt-1 text-sm text-red-600" role="alert">{errors.faturamento}</p>
               )}
             </div>
 
