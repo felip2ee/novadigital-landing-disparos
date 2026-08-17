@@ -49,7 +49,7 @@ export function CaseStudy() {
       </p>
       <p
         ref={statRef}
-        className="mt-10 max-w-3xl text-4xl font-semibold leading-tight tracking-[-0.03em] md:text-6xl"
+        className="mt-10 max-w-4xl text-4xl font-semibold leading-tight tracking-[-0.03em] md:text-7xl"
       >
         O faturamento dobrou com campanhas de remarketing para a própria
         base.

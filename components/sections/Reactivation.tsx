@@ -2,10 +2,10 @@ import { KineticText } from "@/components/ui/KineticText";
 
 export function Reactivation() {
   return (
-    <section className="mx-auto max-w-[1600px] px-8 py-32 text-center md:px-16">
+    <section className="mx-auto max-w-[1600px] px-8 py-32 text-center md:px-16 md:py-40">
       <KineticText
         as="h2"
-        className="mx-auto max-w-2xl text-[28px] font-semibold leading-tight tracking-[-0.02em] text-nova-black md:text-[40px]"
+        className="mx-auto max-w-3xl text-[40px] font-semibold leading-tight tracking-[-0.03em] text-nova-black md:text-[56px]"
         text="Quantos clientes estão parados na sua base hoje?"
       />
       <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-nova-gray-600">

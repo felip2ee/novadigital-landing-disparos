@@ -10,10 +10,10 @@ const scaleTiers = [
 
 export function ProblemSolution() {
   return (
-    <section className="mx-auto max-w-[1600px] px-8 py-24 md:px-16">
+    <section className="mx-auto max-w-[1600px] px-8 py-32 md:px-16 md:py-40">
       <KineticText
         as="h2"
-        className="max-w-3xl text-[28px] font-semibold leading-tight tracking-[-0.02em] text-nova-black md:text-[36px]"
+        className="max-w-3xl text-[40px] font-semibold leading-tight tracking-[-0.03em] text-nova-black md:text-[56px]"
         text="Sem vários celulares, chips e números"
       />
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-nova-gray-600">

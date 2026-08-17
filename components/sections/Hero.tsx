@@ -1,12 +1,11 @@
-import { KineticText } from "@/components/ui/KineticText";
+import { OverlayHeadline } from "@/components/ui/OverlayHeadline";
 
 export function Hero() {
   return (
-    <section className="mx-auto flex max-w-[1600px] flex-col items-start gap-6 px-8 py-24 md:px-16">
+    <section className="mx-auto flex max-w-[1600px] flex-col items-start gap-8 px-8 py-32 md:px-16 md:py-40">
       <span className="h-3 w-3 rounded-sm bg-nova-blue" aria-hidden />
-      <KineticText
-        as="h1"
-        className="max-w-4xl text-[40px] font-semibold leading-[1.05] tracking-[-0.035em] text-nova-black md:text-[56px]"
+      <OverlayHeadline
+        className="max-w-5xl text-[72px] font-semibold leading-[1.02] tracking-[-0.04em] text-nova-black md:text-[96px]"
         text="Envie milhares de mensagens pelo WhatsApp usando um único número"
       />
       <p className="max-w-2xl text-lg leading-relaxed text-nova-gray-600">
